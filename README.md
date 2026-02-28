@@ -13,6 +13,7 @@ Nombre de la Universidad y Carrera:
 Nombres completos de los integrantes:
 
 -Jeysoon Suarez
+-Jose Rojas
 
 Enunciado asignado:
 
